@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>기분 좋은 글 공작소</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-header">
+    <div class="logo-wrap">
+      <div class="pen-logo">🖊️</div>
+      <div class="logo-text">
+        <h1><span class="green">기분 좋은</span> <span class="purple">글 공작소</span></h1>
+        <p>장르별 200가지, 총 1,000가지 글쓰기 틀로 이야기를 다양하게 표현합니다 💗</p>
+      </div>
+    </div>
+
+    <nav class="top-nav">
+    <button class="nav-btn active">⌂ <span><strong>홈</strong></span></button>
+    <button class="nav-btn">▣ <span><strong>내 글 모음</strong></span></button>
+    <button class="nav-btn">☆ <span><strong>즐겨찾기</strong></span></button>
+    <button class="nav-btn">ⓘ <span><strong>이용 안내</strong></span></button>
+</nav>
+
+    <div class="header-actions">
+      <div class="member-chip">
+        <span class="leaf-round">🌿</span>
+        <div><b>무료회원</b><small>남은 크레딧 <strong>2 / 5</strong></small></div>
+      </div>
+      <button class="round-btn">🔔</button>
+      <button class="profile-btn">●</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="left-sidebar">
+      <h2>글 종류 선택</h2>
+
+      <div class="genre-list">
+        <button class="genre-card active" data-genre="에세이">
+          <span class="genre-icon green-bg">🌿</span>
+          <span class="genre-info"><b>에세이</b><small>경험과 생각을 담는 글</small></span>
+          <span class="arrow">›</span>
+        </button>
+        <button class="genre-card" data-genre="시">
+          <span class="genre-icon lavender-bg">🌙</span>
+          <span class="genre-info"><b>시</b><small>마음의 울림을 시로 표현</small></span>
+          <span class="arrow">›</span>
+        </button>
+        <button class="genre-card" data-genre="동시">
+          <span class="genre-icon yellow-bg">🐥</span>
+          <span class="genre-info"><b>동시</b><small>아이들의 마음을 담은 동시</small></span>
+          <span class="arrow">›</span>
+        </button>
+        <button class="genre-card" data-genre="동화">
+          <span class="genre-icon mint-bg">📖</span>
+          <span class="genre-info"><b>동화</b><small>상상력 가득한 이야기</small></span>
+          <span class="arrow">›</span>
+        </button>
+        <button class="genre-card" data-genre="블로그 글">
+          <span class="genre-icon pink-bg">✒️</span>
+          <span class="genre-info"><b>블로그 글</b><small>정보와 경험을 전하는 글</small></span>
+          <span class="arrow">›</span>
+        </button>
+      </div>
+
+      <div class="premium-card">
+        <h3>더 많은 기능을 원하세요?</h3>
+        <p>장르별 200종, 총 1,000종의<br>다양한 글쓰기 템플릿을 사용해요!</p>
+        <div class="flower">🌷</div>
+        <button>✨ 1,000종 템플릿 사용 중</button>
+      </div>
+    </aside>
+
+    <main class="main-column">
+      <section class="compose-card">
+        <div class="compose-title">
+          <h2>🖊️ 어떤 글을 쓰고 싶으신가요? ✨</h2>
+          <button class="example-btn">💡 예시 보기</button>
+        </div>
+
+        <textarea id="promptInput" maxlength="300">어린 시절 외할머니 집 마당에 목단과 봉숭아가 피어 있던 추억</textarea>
+        <div class="count-row"><span id="countText">36 / 300</span></div>
+
+        <div class="options-row">
+          <label>분위기
+            <button class="select-like">💗 따뜻하게 <span>⌄</span></button>
+          </label>
+          <label>글 길이
+            <button class="select-like">🧾 보통 <span>⌄</span></button>
+          </label>
+          <label>독자
+            <button class="select-like">👥 일반 <span>⌄</span></button>
+          </label>
+          <button id="createBtn" class="main-action">✨ 기분좋은 글 만들기</button>
+        </div>
+      </section>
+
+      <section class="result-card">
+        <div class="result-toolbar">
+          <h2>🌿 완성된 글 ✨</h2>
+          <div class="tool-buttons">
+            <button>💗 즐겨찾기</button>
+            <button id="copyBtn">▣ 복사</button>
+            <button id="saveBtn">📥 저장⌄</button>
+          </div>
+        </div>
+
+        <div class="result-box">
+          <div class="result-content">
+            <h3 id="resultTitle">외할머니 집 마당의 봄</h3>
+            <div id="resultText" class="article-text">
+어린 시절, 봄이 되면 가장 먼저 떠오르는 곳은 외할머니 집이었습니다.
+마당 한쪽에 자리한 커다란 목단은 마치 왕비의 옷자락처럼 화려하게 피어났고,
+담벼락 아래 봉숭아는 조그만 손들을 유혹하듯 맑은 분홍빛을 내밀었습니다.
+
+할머니는 늘 그 꽃들 옆에서 웃으며 말씀하셨습니다.
+“꽃은 기다리는 사람에게 가장 예쁘게 핀단다.”
+그 말을 알아듣지 못했을 때도, 나는 마냥 고개를 끄덕이며 꽃잎을 만졌습니다.
+
+바람이 불면 목단 향이 마당 가득 퍼지고,
+봉숭아 꽃잎은 소녀들의 손톱 위에서 작은 비밀처럼 물들었습니다.
+그때의 나는 세상에서 가장 큰 행복이 그 마당 안에 있다고 믿었습니다.
+
+지금도 봄이 오면, 그 마당의 꽃들이 내 마음속에서 다시 피어납니다.
+            </div>
+            <div class="illustration">
+              <div class="mountains"></div>
+              <div class="house">🏡</div>
+              <div class="flowers">🌸🌺🌸</div>
+            </div>
+          </div>
+
+          <div class="rewrite-row">
+            <button data-action="rewrite">↻ 다시 써주세요</button>
+            <button data-action="warmer">💗 더 따뜻하게</button>
+            <button data-action="short">✂ 짧게</button>
+            <button data-action="long">＋ 길게</button>
+            <button data-action="retitle">✒ 제목 다시 만들기</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="footer-message">🛡️ 안전하고 따뜻한 글쓰기 공간, 기분 좋은 글 공작소는 당신의 이야기를 소중히 생각합니다. 💗</div>
+    </main>
+
+    <aside class="right-sidebar">
+      <section class="right-card tools-card">
+        <h3>✨ AI 글쓰기 도구</h3>
+        <button class="tool-card">🖊️ <span><b>문장 다듬기</b><small>문장을 더 자연스럽게 다듬어 줘요</small></span></button>
+        <button class="tool-card">🎀 <span><b>맞춤법 검사</b><small>맞춤법과 띄어쓰기를 확인해요</small></span></button>
+        <button class="tool-card">🧾 <span><b>핵심 요약</b><small>글의 핵심 내용을 요약해 줘요</small></span></button>
+        <button class="tool-card">📝 <span><b>제목 추천</b><small>매력적인 제목을 추천해 줘요</small></span></button>
+      </section>
+
+      <section class="quote-card">
+        <h3>오늘의 한 줄</h3>
+        <div class="tiny-flower">🌼</div>
+        <blockquote>“좋은 글은 마음을 비추는 거울과 같아요.”</blockquote>
+        <p>– 미리암 –</p>
+      </section>
+
+      <section class="invite-card">
+        <div>
+          <h3>친구 초대하고<br>크레딧 받으세요!</h3>
+          <button>초대하기</button>
+        </div>
+        <div class="gift">🎁</div>
+      </section>
+    </aside>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
